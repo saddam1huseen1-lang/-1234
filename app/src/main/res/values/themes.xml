@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AccountingApp" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#0288d1</item>
+        <item name="colorPrimaryDark">#01579b</item>
+        <item name="colorAccent">#0288d1</item>
+        <item name="android:statusBarColor">#01579b</item>
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
